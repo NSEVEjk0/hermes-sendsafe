@@ -83,4 +83,4 @@ Thirty tests cover hidden-content canaries, source preservation, stale scans, ta
 
 The Hermes integration check passed for both formats: risky original reads were blocked, verified-copy reads were allowed, and changed copies were refused. The final upstream catalog validator passed all checks; its one warning identifies the integration test’s import of the actual core loader, outside the plugin runtime. The browser checks passed for Word and Excel inspection, consent, export, preview, download, reverification, invalid uploads, and authentication. Native Desktop rendering and a live model-driven conversation have not been exercised here.
 
-MIT licensed. Built for the Hermes Agent Plugin Hackathon.
+MIT licensed..
